@@ -47,8 +47,14 @@ The prediction drops, which shows that the bonus matters.
 - **Most important feature?** targeted_productivity, then incentive (How it works tab).
 
 ## Backup if the internet fails
+The app runs fully on the laptop, with no internet needed. Predictions are identical; only the fonts fall back to system fonts.
+
+- **Easiest:** double-click `Start_Backup_App.bat` in the `Project\app` folder. The browser opens http://localhost:8501 after a few seconds. Keep the black window open.
+- **Or in PowerShell:**
+
 ```
 cd "C:\Users\bAd1sh0k\Desktop\KBTU\Intro to MC\Project\app"
-streamlit run app.py
+python -m streamlit run app.py
 ```
-This opens http://localhost:8501 in the browser.
+
+Test it once before the exam with Wi-Fi turned off.
