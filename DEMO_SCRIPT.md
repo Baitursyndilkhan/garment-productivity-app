@@ -25,8 +25,8 @@ Predict once. Have the laptop backup ready (see the end of this file).
    > disagree here because this day is unusual: KNN copies similar bad days, the tree uses general rules."
 3. (If time) **Finishing** → ≈ 0.85 from both models.
 
-Typing an example by hand, if asked: change **Incentive** from 90 to 0 in Example 1 and press Predict.
-The prediction drops, which shows that the incentive matters.
+Typing an example by hand, if asked: change **Bonus for the team** from 90 to 0 in the Normal day example and press Predict.
+The prediction drops, which shows that the bonus matters.
 
 ## 2:00–3:00 · Wrap-up (Aruna, then Adilkhan)
 - **Does well:** clearly beats the baseline, accurate on normal sewing days (error ≈ 0.05), and
