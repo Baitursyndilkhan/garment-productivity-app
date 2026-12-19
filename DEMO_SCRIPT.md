@@ -16,14 +16,14 @@ Predict once. Have the laptop backup ready (see the end of this file).
 > Both are saved .joblib pipelines. The app only loads them and never retrains."
 
 ## 1:00–2:00 · Live demo (Alifat)
-1. Click **Example 1: normal sewing day** → **Predict**.
+1. Click **Normal day** → **Predict**.
    KNN ≈ **0.92**, tree ≈ **0.89**: both above the 0.80 target, and the models agree.
    > "A sewing team with a 90 BDT bonus and no stoppages is expected to beat its target."
-2. Click **Example 2: bad sewing day** → **Predict**.
+2. Click **Bad day** → **Predict**.
    KNN ≈ **0.42**, tree ≈ **0.59**: well below the target.
    > "No bonus, a style change and 90 minutes of stoppage pull productivity down. The models
    > disagree here because this day is unusual: KNN copies similar bad days, the tree uses general rules."
-3. (If time) **Example 3: finishing team** → ≈ 0.85 from both models.
+3. (If time) **Finishing** → ≈ 0.85 from both models.
 
 Typing an example by hand, if asked: change **Incentive** from 90 to 0 in Example 1 and press Predict.
 The prediction drops, which shows that the incentive matters.
@@ -33,7 +33,7 @@ The prediction drops, which shows that the incentive matters.
   captures the non-linear effect of incentives.
 - **Limitation:** very bad days are over-predicted, because their causes (machine breakdowns,
   absences) are not in the data. Only 3 months of one factory.
-- Point to the **Week 1–4 tabs** if the examiner wants to see the EDA or the model comparison.
+- Open the **How it works** tab if the examiner asks about features, models or metrics.
 
 ## Likely questions (short answers)
 - **Why regression?** The target is a continuous number (0.23–1.12).
@@ -44,7 +44,7 @@ The prediction drops, which shows that the incentive matters.
 - **Why scale for KNN?** Distances: overtime (thousands) would dominate everything otherwise.
 - **What does R² 0.41 mean?** The model explains about 41% of the variation in productivity.
 - **RMSE 0.125?** A typical prediction is off by about 12.5 percentage points.
-- **Most important feature?** targeted_productivity, then incentive (tree importance tab).
+- **Most important feature?** targeted_productivity, then incentive (How it works tab).
 
 ## Backup if the internet fails
 ```
