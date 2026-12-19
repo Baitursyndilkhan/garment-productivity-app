@@ -1,0 +1,55 @@
+{
+  "models": {
+    "Linear Regression (baseline)": {
+      "test_rmse": 0.1400092212614423,
+      "test_mae": 0.1032408163461375,
+      "test_r2": 0.2617415779133906,
+      "train_r2": 0.40517360198286634,
+      "cv_r2_mean": 0.33925744651825845,
+      "cv_r2_std": 0.07519657278041267,
+      "cv_rmse_mean": 0.14320191776189525,
+      "cv_rmse_std": 0.009023938050415122,
+      "time_split_r2": -7.4090671270488055
+    },
+    "Decision Tree (depth 6, leaf 10)": {
+      "test_rmse": 0.12774260590813835,
+      "test_mae": 0.08353770751869632,
+      "test_r2": 0.3854366279047665,
+      "train_r2": 0.5221434079058433,
+      "cv_r2_mean": 0.3493912255085157,
+      "cv_r2_std": 0.030350179253295435,
+      "cv_rmse_mean": 0.14234475282881373,
+      "cv_rmse_std": 0.0067094337529614405,
+      "time_split_r2": 0.33817976699870156
+    },
+    "KNN (k=7, distance)": {
+      "test_rmse": 0.12528210009308693,
+      "test_mae": 0.08497703528787065,
+      "test_r2": 0.40888336720914986,
+      "train_r2": 0.9999999999999803,
+      "cv_r2_mean": 0.3934466904391115,
+      "cv_r2_std": 0.061953215788570264,
+      "cv_rmse_mean": 0.1373637688170783,
+      "cv_rmse_std": 0.009977908900625257,
+      "time_split_r2": 0.08862905665837384
+    }
+  },
+  "tree_importance": {
+    "targeted_productivity": 0.41,
+    "incentive": 0.1897,
+    "smv": 0.1594,
+    "no_of_workers": 0.0886,
+    "department": 0.0707,
+    "quarter": 0.0418,
+    "team": 0.0268,
+    "wip": 0.0128,
+    "over_time": 0.0002,
+    "day": 0.0,
+    "month": 0.0,
+    "idle_time": 0.0,
+    "idle_men": 0.0,
+    "no_of_style_change": 0.0
+  },
+  "n_train": 957,
+  "n_test": 240
+}
